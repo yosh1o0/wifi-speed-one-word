@@ -9,15 +9,15 @@ The second candidate has the best single word: "Dial-up" dates the pain
 instantly. But its note only repeats the idea of buffering.
 
 Revision: the final note escalates instead of repeating — the loading
-spinner itself now needs a loading spinner. That recursive image lands
-in exactly eight words, needs no setup, and makes the one word feel
-earned rather than merely nostalgic.
+spinner has settled in for so long it brought a packed lunch. That
+concrete image lands in exactly eight words, saves the punchline for
+the last word, and makes the one word feel earned, not nostalgic.
 """
 
 import os
 from pathlib import Path
 
-LINE = "Dial-up. The loading spinner has its own loading spinner."
+LINE = "Dial-up. Even the loading spinner brought a packed lunch."
 
 
 def main() -> None:
